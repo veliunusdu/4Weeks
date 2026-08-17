@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+  <body>
+    <main>
+      <div id="offers"></div>
+    </main>
+
+    <script>
+      setTimeout(() => {
+        const offers = document.querySelector("#offers");
+
+        offers.innerHTML = `
+          <section class="offer-card">
+            <h2 class="title">HP Pavilion 14</h2>
+            <span class="brand">HP</span>
+            <span class="price">27.999,00 TL</span>
+            <span class="availability">Stokta var</span>
+            <a class="details" href="https://example.com/laptops/hp-pavilion-14?id=30">
+              Details
+            </a>
+          </section>
+
+          <section class="offer-card">
+            <h2 class="title">Acer Aspire 7</h2>
+            <span class="brand">Acer</span>
+            <span class="price">31.250,50 TL</span>
+            <span class="availability">Stokta var</span>
+            <a class="details" href="https://example.com/laptops/acer-aspire-7?id=40">
+              Details
+            </a>
+          </section>
+        `;
+      }, 100);
+    </script>
+  </body>
+</html>
